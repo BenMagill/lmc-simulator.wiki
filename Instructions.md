@@ -12,5 +12,3 @@
 |BRA   |Branch to an address   |
 |HLT   |Stop execution   |
 |DAT   |Assign a memory location to store data in   |
-
-# Modes of addressing
