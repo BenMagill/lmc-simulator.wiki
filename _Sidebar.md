@@ -1,4 +1,4 @@
 [Home](home.md)
 
 LMC Language
-[Instructions](instructions.md)
+* [Instructions](Instructions)
